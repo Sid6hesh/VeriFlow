@@ -19,7 +19,7 @@ st.set_page_config(
     initial_sidebar_state="collapsed",
 )
 
-GEMINI_MODEL = "gemini-3.8-flash"
+GEMINI_MODEL = "gemini-3.5-flash"
 
 # ── SAMPLE DATA ───────────────────────────────────────────────
 SAMPLE_RULES = """\
