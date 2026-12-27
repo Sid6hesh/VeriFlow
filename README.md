@@ -15,21 +15,26 @@ VeriFlow is an AI agent that reads the teacher's submission rules, reads your PD
 ---
 **Live demo:** https://veriflow-912.streamlit.app/
 
+---
+
 ## Screenshots
 
-<img width="50%" alt="Screenshot 1" src="https://github.com/user-attachments/assets/c7916622-e8e7-4e96-b396-ae1a967e6fca" />
+<p align="center">
+  <img width="49%" alt="Screenshot 1" src="https://github.com/user-attachments/assets/c7916622-e8e7-4e96-b396-ae1a967e6fca" />
+  <img width="49%" alt="Screenshot 2" src="https://github.com/user-attachments/assets/ac00821b-5216-4446-8d06-9e994eba74a1" />
+</p>
 
-<img width="50%" alt="Screenshot 2" src="https://github.com/user-attachments/assets/ac00821b-5216-4446-8d06-9e994eba74a1" />
+<p align="center">
+  <img width="32%" alt="Screenshot 3" src="https://github.com/user-attachments/assets/4af43646-5d8c-411c-8164-0dcc679b3ea0" />
+  <img width="32%" alt="Screenshot 4" src="https://github.com/user-attachments/assets/d87d2907-85fa-4169-a322-8a9e52c341ab" />
+  <img width="32%" alt="Screenshot 5" src="https://github.com/user-attachments/assets/2e83fd9a-45dd-4b26-bb3b-eb2bf6526337" />
+</p>
 
-<img width="50%" alt="Screenshot 3" src="https://github.com/user-attachments/assets/4af43646-5d8c-411c-8164-0dcc679b3ea0" />
+<p align="center">
+  <img width="49%" alt="Screenshot 6" src="https://github.com/user-attachments/assets/875cbb9d-7573-4b4b-952c-4899dc3b80f6" />
+  <img width="49%" alt="Screenshot 7" src="https://github.com/user-attachments/assets/632b1501-cc81-44c7-88b2-69a34277f544" />
+</p>
 
-<img width="50%" alt="Screenshot 4" src="https://github.com/user-attachments/assets/d87d2907-85fa-4169-a322-8a9e52c341ab" />
-
-<img width="50%" alt="Screenshot 5" src="https://github.com/user-attachments/assets/2e83fd9a-45dd-4b26-bb3b-eb2bf6526337" />
-
-<img width="50%" alt="Screenshot 6" src="https://github.com/user-attachments/assets/875cbb9d-7573-4b4b-952c-4899dc3b80f6" />
-
-<img width="50%" alt="Screenshot 7" src="https://github.com/user-attachments/assets/632b1501-cc81-44c7-88b2-69a34277f544" />
 
 ---
 ## How the Agent Works
