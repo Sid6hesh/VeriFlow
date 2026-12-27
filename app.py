@@ -1137,14 +1137,12 @@ def main():
         )
 
     st.html("<div style='height:.8rem'></div>")
-
-    # ── BUTTONS ───────────────────────────────────────────────
+# ── BUTTON ───────────────────────────────────────────
     run = st.button(
-        ":material/play_arrow: Run check",
+    ":material/play_arrow: Run check",
         type="primary", key="run_btn", width="stretch",
     )
-       st.button("Try with sample data", key="sample_btn", on_click=load_sample)
-
+    st.button("Try with sample data", key="sample_btn", on_click=load_sample)
     # ── EMPTY STATE ───────────────────────────────────────────
     if not run and not st.session_state.get("last_result"):
         st.html("""<div style="text-align:center;padding:2.5rem 1rem;">
