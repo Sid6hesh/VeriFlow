@@ -979,6 +979,10 @@ def _render_footer():
 # ══════════════════════════════════════════════════════════════
 #  MAIN
 # ══════════════════════════════════════════════════════════════
+def load_sample():
+    st.session_state["rules_box"] = SAMPLE_RULES
+    st.session_state["use_sample"] = True
+    st.session_state["sample_rules"] = SAMPLE_RULES
 def main():
     # CSS
     st.html(MASTER_CSS)
@@ -1126,7 +1130,6 @@ def main():
 
     # Sample + notices
     if st.session_state.get("use_sample"):
-        rules_input = st.session_state["sample_rules"]
         st.info(
             "Sample loaded. The report intentionally **fails Rule 1** (too short) "
             "and **Rule 3** (missing 'Results' heading). Click **Run check** to continue.",
@@ -1140,10 +1143,7 @@ def main():
         ":material/play_arrow: Run check",
         type="primary", key="run_btn", width="stretch",
     )
-    if st.button("Try with sample data", key="sample_btn"):
-        st.session_state["rules_box"]    = SAMPLE_RULES
-        st.session_state["use_sample"]   = True
-        st.session_state["sample_rules"] = SAMPLE_RULES
+       st.button("Try with sample data", key="sample_btn", on_click=load_sample)
 
     # ── EMPTY STATE ───────────────────────────────────────────
     if not run and not st.session_state.get("last_result"):
